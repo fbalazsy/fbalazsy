@@ -6,4 +6,4 @@ LLM agents · multi-agent systems · RAG
 
 Porsche · McDonald's · Atos · Pikto · Molive
 
-[LinkedIn](https://www.linkedin.com/in/fbalazsy) · Linux on Apple Silicon, straight-six engines, loud music.
+[LinkedIn](https://www.linkedin.com/in/fbalazsy) · Martial arts, straight-six engines, loud music.
