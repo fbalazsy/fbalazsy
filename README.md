@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://fbalazsy.com">
-    <img src=".github/banner.png" width="100%" alt="It went dark. A prompt is a bug to fix.">
+    <img src=".github/banner.png" width="100%" alt="It went dark. so we can see the light. A prompt is a bug to fix.">
   </a>
 </p>
 
