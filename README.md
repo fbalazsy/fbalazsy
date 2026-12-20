@@ -1,9 +1,15 @@
-<p align="center"><img src=".github/banner.png" width="100%" alt="František Balázsy — AI engineer, Kazuki"></p>
+<p align="center">
+  <a href="https://fbalazsy.com">
+    <img src=".github/banner.png" width="100%" alt="It went dark. A prompt is a bug to fix.">
+  </a>
+</p>
 
-**AI engineer. 12 years freelance. Now [Kazuki](https://kazuki.sk).** Remote from Nitra, Slovakia.
+I build machines that ship code. Then I turn off the lights.
 
-LLM agents · multi-agent systems · RAG
+[andy](https://github.com/fbalazsy/andy) — Linux on Android, natively.
+[omandy](https://github.com/fbalazsy/omandy) — Omarchy in your pocket.
+[breezeway](https://github.com/fbalazsy/breezeway) — one session, desk to phone.
 
-Porsche · McDonald's · Atos · Pikto · Molive
+Shipped for Porsche Engineering, Tatra banka, McDonald's, Atos.
 
-[LinkedIn](https://www.linkedin.com/in/fbalazsy) · Martial arts, straight-six engines, loud music.
+[Kazuki](https://kazuki.sk) · [Aurora Silicon](https://github.com/aurora-silicon) · [fbalazsy.com](https://fbalazsy.com)
