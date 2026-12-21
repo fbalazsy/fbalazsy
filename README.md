@@ -1,18 +1,17 @@
 <p align="center">
   <a href="https://fbalazsy.com">
-    <img src=".github/banner.png" width="100%" alt="The factory runs dark.">
+    <img src=".github/banner.png" width="100%" alt="Lights out.">
   </a>
 </p>
 
-Systems engineer building self-evolving software factories and low-level systems. Most engineers use AI to type faster inside the old loop — I build closed loops that write, verify, and ship code unattended.
+Software that writes, tests, and ships itself.
 
-- `open-car` — engine control unit diagnostics and calibration.
-- [andy](https://github.com/fbalazsy/andy) — native Linux desktop substrate on Android.
-- [Aurora Silicon](https://github.com/aurora-silicon) — Linux on Apple Silicon, contributor.
-- [breezeway](https://github.com/fbalazsy/breezeway) — session continuity across desktop and phone.
+- `open-car` — ECU diagnostics & calibration
+- [andy](https://github.com/fbalazsy/andy) — native Linux on Android
+- [Aurora Silicon](https://github.com/aurora-silicon) — Linux on Apple Silicon, contributor
+- [breezeway](https://github.com/fbalazsy/breezeway) — desk-to-phone continuity
 
-Founder at [Kazuki](https://kazuki.sk) — autonomous AI engineering.
-Production systems for Porsche Engineering, Tatra banka, McDonald's, Atos.
+Founder, [Kazuki](https://kazuki.sk) — Porsche Engineering · Tatra banka · McDonald's · Atos.
 
 Martial arts. Japanese straight-sixes. Punk.
 
