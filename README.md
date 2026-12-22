@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://fbalazsy.com">
-    <img src=".github/banner.png" width="100%" alt="Lights out.">
+    <img src=".github/banner.png" width="100%" alt="Welcome to the real world.">
   </a>
 </p>
 
