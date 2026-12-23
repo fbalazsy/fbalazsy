@@ -6,9 +6,10 @@
 
 Software that writes, tests, and ships itself.
 
+`HOBBY //`
 - `open-car` — ECU diagnostics & calibration
 - [andy](https://github.com/fbalazsy/andy) — native Linux on Android
-- [Aurora Silicon](https://github.com/aurora-silicon) — Linux on Apple Silicon, contributor
+- [Aurora Silicon](https://github.com/aurora-silicon) — Linux on Apple Silicon, team member
 - [breezeway](https://github.com/fbalazsy/breezeway) — desk-to-phone continuity
 
 Founder, [Kazuki](https://kazuki.sk) — Porsche Engineering · Tatra banka · McDonald's · Atos.
