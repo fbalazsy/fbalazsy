@@ -4,8 +4,6 @@
   </a>
 </p>
 
-**FRANTIŠEK BALÁZSY // MORPHEUS**
-
 Software that writes, tests, and ships itself.
 
 `WORK //`
@@ -20,4 +18,4 @@ Software that writes, tests, and ships itself.
 
 Martial arts. Straight-sixes. Punk.
 
-[fbalazsy.com](https://fbalazsy.com) · [*@fbalazsy.com](mailto:morpheus@fbalazsy.com) · [linkedin](https://www.linkedin.com/in/fbalazsy)
+[fbalazsy.com](https://fbalazsy.com) · [*@fbalazsy.com](mailto:fero@fbalazsy.com) · [linkedin](https://www.linkedin.com/in/fbalazsy)
