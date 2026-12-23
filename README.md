@@ -9,7 +9,7 @@
 Software that writes, tests, and ships itself.
 
 `WORK //`
-- Founder, [Kazuki](https://kazuki.sk) · [*@kazuki.sk](mailto:info@kazuki.sk)
+- Founder, [Kazuki](https://kazuki.sk) · [*@kazuki.sk](mailto:business@kazuki.sk)
 - Porsche Engineering · Tatra banka · McDonald's · Atos
 
 `HOBBY //`
