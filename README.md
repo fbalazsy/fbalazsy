@@ -4,9 +4,13 @@
   </a>
 </p>
 
+**FRANTIŠEK BALÁZSY // MORPHEUS**
+
 Software that writes, tests, and ships itself.
 
-Founder, [Kazuki](https://kazuki.sk) — Porsche Engineering · Tatra banka · McDonald's · Atos.
+`WORK //`
+- Founder, [Kazuki](https://kazuki.sk) · [*@kazuki.sk](mailto:info@kazuki.sk)
+- Porsche Engineering · Tatra banka · McDonald's · Atos
 
 `HOBBY //`
 - [Aurora Silicon](https://github.com/aurora-silicon) — Linux on Apple Silicon, team member
@@ -16,4 +20,4 @@ Founder, [Kazuki](https://kazuki.sk) — Porsche Engineering · Tatra banka · M
 
 Martial arts. Japanese straight-sixes. Punk.
 
-[kazuki.sk](https://kazuki.sk) · [*@fbalazsy.com](mailto:morpheus@fbalazsy.com) · [fbalazsy.com](https://fbalazsy.com)
+[fbalazsy.com](https://fbalazsy.com) · [*@fbalazsy.com](mailto:morpheus@fbalazsy.com) · [linkedin](https://www.linkedin.com/in/fbalazsy)
