@@ -18,6 +18,6 @@ Software that writes, tests, and ships itself.
 - [open-car](https://github.com/fbalazsy/open-car) — ECU diagnostics & calibration
 - [breezeway](https://github.com/fbalazsy/breezeway) — desk-to-phone continuity
 
-Martial arts. Japanese straight-sixes. Punk.
+Martial arts. Straight-sixes. Punk.
 
 [fbalazsy.com](https://fbalazsy.com) · [*@fbalazsy.com](mailto:morpheus@fbalazsy.com) · [linkedin](https://www.linkedin.com/in/fbalazsy)
